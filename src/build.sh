@@ -16,5 +16,5 @@ echo $DISTRO > .distro_zab.txt
 # Ensure sudo is installed
 apt-get update && apt-get install sudo -y
 bash /tmp/linux-on-ibm-z-scripts/OpenResty/${version}/build_openresty.sh -y
-tar cvfz openresty-${version}-linux-s390x.tar.gz /usr/local/openresty/ 
+tar cvfz openresty-${version}-linux-s390x.tar.gz /opt/openresty/ 
 exit 0
